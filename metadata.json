@@ -1,0 +1,6 @@
+{
+  "name": "Vẽ hình học & Toán trực quan",
+  "description": "Ứng dụng vẽ hình học phẳng, hình học không gian 3D (hình mẫu đáy hình thang tuỳ chọn, dựng giao điểm, giao tuyến, đường song song), tích phân, đồ thị hàm số, khối đặc biệt và ghi chú toán học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
